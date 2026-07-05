@@ -1,0 +1,90 @@
+/* Westbright stylesheet */
+
+body {
+	font-family: Verdana, sans-serif;
+	margin-left: 2em;
+	margin-right: 2em;
+	text-align: justify;
+}
+
+#header {
+	padding: 0;
+}
+#header img, #header a img {
+	border: 0;
+	float: left;
+	text-align: left;
+}
+#header #strapline {
+	float: right;
+	width: 60%;
+}
+
+img.screenshot {
+	border: 0;
+}
+
+.brand {
+	font-family: "Century Gothic", sans-serif;
+	font-size: x-large;
+	font-weight: normal;
+	letter-spacing: 0.1ex;
+}
+
+#strapline {
+	font-size: smaller;
+	font-weight: normal;
+}
+
+hr {
+	margin-top: 1em;
+	margin-bottom: 1em;
+	padding: 0;
+	color: gray;
+	clear: both;
+}
+
+#main {
+	margin-top: 0.5em;
+/*	margin-left: 34%;*/
+}
+
+a img {
+  border: 0;
+}
+
+.post img {
+	border: 1px black solid;
+	margin-left: 1em;
+	vertical-align: top;
+}
+
+.post img.right {
+	float: right;
+}
+
+.infobox {
+	margin: 0.5em;
+	border: 1px dashed gray;
+	padding: 0.5em;
+	background-color: #FFFFB8;
+	color: black;
+}
+
+vcard.photo {
+	float:left;
+	margin-right:4px
+}
+
+.smallprint, .post p.info {
+	color: gray;
+	font-size: 80%;
+}
+.post h2 {
+	margin-bottom: 0;
+}
+
+code, pre {
+	background-color: #FFFFB8;
+	color: black;
+}

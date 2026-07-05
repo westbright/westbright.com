@@ -1,0 +1,11 @@
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^westbright.co.uk$ [OR]
+RewriteCond %{HTTP_HOST} ^www.westbright.co.uk$
+RewriteRule ^/?(.*)$ http://www.westbright.com/$1 [R=301,L]
+RewriteBase /blog/
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /blog/index.php [L]
+</IfModule>
