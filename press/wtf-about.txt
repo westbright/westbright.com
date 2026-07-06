@@ -1,0 +1,28 @@
+Which Thing First? (WTF?) - press kit
+Westbright Ltd
+
+WHAT IT IS
+Which Thing First? (WTF?) is a refreshingly simple iOS app for deciding what to
+do first. Instead of staring at a long list, it shows you two things at a time
+and asks the one question that cuts through: which thing first? A few quick
+choices become a clear, ranked list.
+
+FACTS
+Name:       Which Thing First? (WTF?)
+Developer:  Westbright Ltd (Matt West), West Yorkshire, United Kingdom
+Platform:   iOS - iPhone and iPad
+Price:      Free, with a one-time in-app upgrade to unlock unlimited lists and
+            items (no subscription)
+Category:   Productivity
+App Store:  https://apps.apple.com/app/id416983558
+Website:    https://westbright.com/
+Contact:    support@westbright.com
+
+PRIVACY
+No ads, no accounts, no tracking. Lists stay on the device.
+
+ASSETS IN THIS KIT
+wtf-icon-1024.png         - app icon, 1024 x 1024
+wtf-screenshot-lists.png  - iPhone screenshot (lists)
+wtf-screenshot-compare.png- iPhone screenshot (compare two things)
+wtf-screenshot-ranked.png - iPhone screenshot (ranked result)

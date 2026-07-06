@@ -1,78 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
-
-<url>
-  <loc>http://www.westbright.com/</loc>
-  <lastmod>2009-04-29T18:42:33+00:00</lastmod>
-  <changefreq>weekly</changefreq>
-</url>
-<url>
-  <loc>http://www.westbright.com/blog/</loc>
-  <changefreq>weekly</changefreq>
-</url>
-<url>
-  <loc>http://www.westbright.com/blog/about/</loc>
-  <changefreq>weekly</changefreq>
-</url>
-<url>
-  <loc>http://www.westbright.com/blog/2009/02/objective-c-style-guide/</loc>
-  <changefreq>weekly</changefreq>
-</url>
-<url>
-  <loc>http://www.westbright.com/blog/author/mattwestbright/</loc>
-  <changefreq>weekly</changefreq>
-</url>
-<url>
-  <loc>http://www.westbright.com/blog/category/uncategorized/</loc>
-  <changefreq>weekly</changefreq>
-</url>
-<url>
-  <loc>http://www.westbright.com/blog/tag/iphone/</loc>
-  <changefreq>weekly</changefreq>
-</url>
-<url>
-  <loc>http://www.westbright.com/blog/tag/mac/</loc>
-  <changefreq>weekly</changefreq>
-</url>
-<url>
-  <loc>http://www.westbright.com/blog/2008/11/nsmanchester-november-meeting/</loc>
-  <changefreq>weekly</changefreq>
-</url>
-<url>
-  <loc>http://www.westbright.com/blog/2008/06/thoughts-on-wwdc-2008/</loc>
-  <changefreq>weekly</changefreq>
-</url>
-<url>
-  <loc>http://www.westbright.com/blog/2008/06/fixing-php-pdo-after-mac-os-x-update/</loc>
-  <changefreq>weekly</changefreq>
-</url>
-<url>
-  <loc>http://www.westbright.com/blog/tag/webdev/</loc>
-  <changefreq>weekly</changefreq>
-</url>
-<url>
-  <loc>http://www.westbright.com/blog/2008/05/some-recent-history/</loc>
-  <changefreq>weekly</changefreq>
-</url>
-<url>
-  <loc>http://www.westbright.com/blog/2009/02/</loc>
-  <changefreq>weekly</changefreq>
-</url>
-<url>
-  <loc>http://www.westbright.com/blog/2008/11/</loc>
-  <changefreq>weekly</changefreq>
-</url>
-<url>
-  <loc>http://www.westbright.com/blog/2008/06/</loc>
-  <changefreq>weekly</changefreq>
-</url>
-<url>
-  <loc>http://www.westbright.com/blog/2008/05/</loc>
-  <changefreq>weekly</changefreq>
-</url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+        <loc>https://westbright.com/</loc>
+        <lastmod>2026-07-06</lastmod>
+    </url>
+    <url>
+        <loc>https://westbright.com/zombies/</loc>
+        <lastmod>2026-07-06</lastmod>
+    </url>
+    <url>
+        <loc>https://westbright.com/support/</loc>
+        <lastmod>2026-07-06</lastmod>
+    </url>
+    <url>
+        <loc>https://westbright.com/press/</loc>
+        <lastmod>2026-07-06</lastmod>
+    </url>
+    <url>
+        <loc>https://westbright.com/wtf/privacy-policy.html</loc>
+        <lastmod>2026-07-06</lastmod>
+    </url>
 </urlset>
