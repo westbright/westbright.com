@@ -2,15 +2,25 @@
 <html lang="en-GB">
 <head>
     <meta charset="utf-8">
+    <!-- Redirect before the body paints, so no interstitial flashes. -->
+    <script>location.replace("https://westbright.com/#wtf");</script>
     <title>Which Thing First? (WTF?) - Westbright</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="refresh" content="0; url=https://apps.apple.com/app/id416983558">
-    <link rel="canonical" href="https://apps.apple.com/app/id416983558">
+    <meta http-equiv="refresh" content="0; url=https://westbright.com/#wtf">
+    <link rel="canonical" href="https://westbright.com/#wtf">
     <meta name="robots" content="noindex">
+    <style>
+        /* Match the site background so the no-JS fallback blends in. */
+        html { background: #fbf7f0; }
+        @media (prefers-color-scheme: dark) { html { background: #14110b; } }
+    </style>
 </head>
 <body>
-    <p>Taking you to Which Thing First? on the App Store.
-       If nothing happens, <a href="https://apps.apple.com/app/id416983558">tap here</a>.</p>
-    <script>location.replace("https://apps.apple.com/app/id416983558");</script>
+    <!-- Only ever seen if JavaScript is disabled; the meta refresh still redirects. -->
+    <noscript>
+        <p style="font: 16px/1.5 -apple-system, system-ui, sans-serif; padding: 1rem;">
+            <a href="https://westbright.com/#wtf">Continue to Which Thing First? at westbright.com</a>
+        </p>
+    </noscript>
 </body>
 </html>
