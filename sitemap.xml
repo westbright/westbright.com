@@ -2,22 +2,54 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://westbright.com/</loc>
-        <lastmod>2026-07-06</lastmod>
+        <lastmod>2026-07-13</lastmod>
     </url>
     <url>
         <loc>https://westbright.com/zombies/</loc>
-        <lastmod>2026-07-06</lastmod>
+        <lastmod>2026-07-13</lastmod>
     </url>
     <url>
         <loc>https://westbright.com/support/</loc>
-        <lastmod>2026-07-06</lastmod>
+        <lastmod>2026-07-13</lastmod>
+    </url>
+    <url>
+        <loc>https://westbright.com/fr/support/</loc>
+        <lastmod>2026-07-13</lastmod>
+    </url>
+    <url>
+        <loc>https://westbright.com/it/support/</loc>
+        <lastmod>2026-07-13</lastmod>
+    </url>
+    <url>
+        <loc>https://westbright.com/de/support/</loc>
+        <lastmod>2026-07-13</lastmod>
+    </url>
+    <url>
+        <loc>https://westbright.com/es/support/</loc>
+        <lastmod>2026-07-13</lastmod>
     </url>
     <url>
         <loc>https://westbright.com/press/</loc>
-        <lastmod>2026-07-06</lastmod>
+        <lastmod>2026-07-13</lastmod>
     </url>
     <url>
-        <loc>https://westbright.com/wtf/privacy-policy.html</loc>
-        <lastmod>2026-07-06</lastmod>
+        <loc>https://westbright.com/wtf/privacy/</loc>
+        <lastmod>2026-07-13</lastmod>
+    </url>
+    <url>
+        <loc>https://westbright.com/fr/wtf/privacy/</loc>
+        <lastmod>2026-07-13</lastmod>
+    </url>
+    <url>
+        <loc>https://westbright.com/it/wtf/privacy/</loc>
+        <lastmod>2026-07-13</lastmod>
+    </url>
+    <url>
+        <loc>https://westbright.com/de/wtf/privacy/</loc>
+        <lastmod>2026-07-13</lastmod>
+    </url>
+    <url>
+        <loc>https://westbright.com/es/wtf/privacy/</loc>
+        <lastmod>2026-07-13</lastmod>
     </url>
 </urlset>
