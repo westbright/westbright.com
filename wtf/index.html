@@ -2,25 +2,158 @@
 <html lang="en-GB">
 <head>
     <meta charset="utf-8">
-    <!-- Redirect before the body paints, so no interstitial flashes. -->
-    <script>location.replace("https://westbright.com/#wtf");</script>
-    <title>Which Thing First? (WTF?) - Westbright</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta http-equiv="refresh" content="0; url=https://westbright.com/#wtf">
-    <link rel="canonical" href="https://westbright.com/#wtf">
-    <meta name="robots" content="noindex">
-    <style>
-        /* Match the site background so the no-JS fallback blends in. */
-        html { background: #fbf7f0; }
-        @media (prefers-color-scheme: dark) { html { background: #14110b; } }
-    </style>
+    <title>Which Thing First? (WTF?) - decide what to do first - Westbright</title>
+    <meta name="description" content="Which Thing First? (WTF?) is a refreshingly simple iOS app for deciding what to do first. Compare two things at a time and a clear, ranked list falls out.">
+    <meta name="theme-color" content="#fbf7f0" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#14110b" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="/img/wtf-appicon.png" type="image/png">
+    <link rel="canonical" href="https://westbright.com/wtf/">
+
+    <meta property="og:title" content="Which Thing First? (WTF?)">
+    <meta property="og:description" content="A refreshingly simple iOS app for deciding what to do first.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://westbright.com/wtf/">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
-    <!-- Only ever seen if JavaScript is disabled; the meta refresh still redirects. -->
-    <noscript>
-        <p style="font: 16px/1.5 -apple-system, system-ui, sans-serif; padding: 1rem;">
-            <a href="https://westbright.com/#wtf">Continue to Which Thing First? at westbright.com</a>
-        </p>
-    </noscript>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="wrap">
+            <a class="brand" href="/">West<span class="bright">bright</span></a>
+            <nav class="site-nav" aria-label="Primary">
+                <a href="/wtf/" aria-current="page">WTF?</a>
+                <a href="/#consulting">Consulting</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero">
+            <div class="wrap">
+                <div class="hero-head">
+                    <div class="hero-text">
+                        <h1>Which Thing First?</h1>
+                        <p class="lead">A refreshingly simple iOS app for deciding what to do first. No due dates to juggle, no system to learn - just compare two things at a time, and a clear, ranked list falls out.</p>
+                        <a class="appstore" href="https://apps.apple.com/app/id416983558">
+                            <img src="/img/appstore-badge.svg" alt="Download on the App Store" width="160" height="48">
+                        </a>
+                    </div>
+                    <div class="hero-art">
+                        <a class="app-icon" href="https://apps.apple.com/app/id416983558">
+                            <img src="/img/wtf-appicon.png" width="256" height="256"
+                                 alt="Which Thing First? on the App Store">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="how-heading">
+            <div class="wrap">
+                <h2 id="how-heading">How it works</h2>
+                <div class="steps">
+                    <div class="step">
+                        <img class="shot" src="/img/shot-unsorted.png" alt="A list called Work with three items, not yet sorted." width="500" height="1086" loading="lazy">
+                        <p class="num">Step 1</p>
+                        <h3>Add your things</h3>
+                        <p>Type in what's on your mind - tasks, films to watch, anything. Keep separate lists if you like.</p>
+                    </div>
+                    <div class="step">
+                        <img class="shot" src="/img/shot-compare.png" alt="The app asking which of two items comes first." width="500" height="1086" loading="lazy">
+                        <p class="num">Step 2</p>
+                        <h3>Pick, two at a time</h3>
+                        <p>WTF? pairs them up and asks the only question that matters: which first? Tap the winner.</p>
+                    </div>
+                    <div class="step">
+                        <img class="shot" src="/img/shot-ranked.png" alt="The app showing a finished, ranked list." width="500" height="1086" loading="lazy">
+                        <p class="num">Step 3</p>
+                        <h3>Get a ranked list</h3>
+                        <p>Your choices become a clear order - so you always know what to do next.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="inside-heading">
+            <div class="wrap">
+                <h2 id="inside-heading">Made for real life</h2>
+                <div class="features">
+                    <div class="feature">
+                        <h3>Multiple lists</h3>
+                        <p>Keep separate lists for work, home, what to read next - anything.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Siri &amp; Shortcuts</h3>
+                        <p>Ask for your top thing without even opening the app.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Beautifully accessible</h3>
+                        <p>A fast, clean design with full VoiceOver support, on iPhone and iPad.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Private by design</h3>
+                        <p>No ads, no accounts, no tracking. Your lists stay on your device. <a href="/wtf/privacy/">Read the privacy policy</a>.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Try it all, free</h3>
+                        <p>Every feature is in the free version - capped at 2 lists of 4 items each, so you can see if it helps. One upgrade unlocks unlimited; no subscription.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Modern &amp; native</h3>
+                        <p>A fast, fully native app, built from the ground up for today's iPhone and iPad.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="new-heading">
+            <div class="wrap">
+                <h2 id="new-heading">What's new in 2.1</h2>
+                <p class="sub">The latest update to WTF?</p>
+                <div class="features">
+                    <div class="feature">
+                        <h3>Now in five languages</h3>
+                        <p>The whole app is fully translated into French, Italian, German and Spanish.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Share a list</h3>
+                        <p>Export a list as plain text, copy it, or add its items to Apple Reminders.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Paste to import</h3>
+                        <p>Start a new list from items you already have - just paste them in.</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Polished throughout</h3>
+                        <p>Plus a host of small refinements across the app.</p>
+                    </div>
+                </div>
+                <div class="center-cta">
+                    <a class="appstore" href="https://apps.apple.com/app/id416983558">
+                        <img src="/img/appstore-badge.svg" alt="Download on the App Store" width="160" height="48">
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <p>© 2026 Westbright Ltd · West Yorkshire, United Kingdom</p>
+            <nav aria-label="Footer">
+                <a href="/wtf/">WTF?</a>
+                <a href="/support/">Support</a>
+                <a href="/wtf/privacy/">Privacy</a>
+                <a href="/press/">Press</a>
+                <a href="mailto:support@westbright.com">Contact</a>
+            </nav>
+        </div>
+    </footer>
 </body>
 </html>
